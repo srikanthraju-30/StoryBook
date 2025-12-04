@@ -1,0 +1,52 @@
+.export-button {
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #d1d4db;
+  transition: 0.2s ease;
+}
+
+/* sizes */
+.export-button--small {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.export-button--medium {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.export-button--large {
+  padding: 10px 16px;
+  font-size: 16px;
+}
+
+/* modes */
+.export-button--primary {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+.export-button--primary:hover {
+  background-color: #1d4ed8;
+}
+
+.export-button--secondary {
+  background-color: white;
+  color: #4b5563;
+}
+
+.export-button--secondary:hover {
+  background-color: #f0f7ff;
+}
+
+/* icon */
+.export-button__icon {
+  width: 16px;
+  height: 16px;
+}
